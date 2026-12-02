@@ -2,4 +2,4 @@ Oeuvre turns unused resources into shared opportunities. Instead of every househ
 
 
 
-#NOTE: This was for a competition not real world production. The backend doesnt work any longer and accounts cannot be created or deleted as database has been deleted. THIS REPO IS NOW ARCHIVED 
+# NOTE: This was for a competition not real world production. The backend doesnt work any longer and accounts cannot be created or deleted as database has been deleted. THIS REPO IS NOW ARCHIVED 
